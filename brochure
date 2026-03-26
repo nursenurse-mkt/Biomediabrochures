@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Biomedia Brochure Library</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>🧬 Biomedia Brochure Library</h1>
+    <input type="text" id="search" placeholder="Search brochure...">
+</header>
+
+<div class="filters">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('cell')">Cell Culture</button>
+    <button onclick="filterSelection('assay')">Assay</button>
+    <button onclick="filterSelection('instrument')">Instrument</button>
+</div>
+
+<div class="grid" id="grid">
+
+<!-- Card -->
+<div class="card cell">
+    <a href="https://drive.google.com/file/d/1W4jTTwncth1t6viXyzsdU7Ujyo2y2nHr/view" target="_blank">
+        <iframe src="https://drive.google.com/file/d/1W4jTTwncth1t6viXyzsdU7Ujyo2y2nHr/preview"></iframe>
+        <h3>Cell Xpand® HPL</h3>
+        <p>Cell culture supplement</p>
+    </a>
+</div>
+
+<div class="card cell">
+    <a href="https://drive.google.com/file/d/1pHNM-pbmSa9PI6CdBrmWAzxTAUrvWUaW/view" target="_blank">
+        <iframe src="https://drive.google.com/file/d/1pHNM-pbmSa9PI6CdBrmWAzxTAUrvWUaW/preview"></iframe>
+        <h3>ThawReady™ Kits</h3>
+        <p>3D Spheroid culture</p>
+    </a>
+</div>
+
+<div class="card assay">
+    <a href="https://drive.google.com/file/d/1aXhO1nuE8u5tRAxqkPvXNkO-tH5BuCDC/view" target="_blank">
+        <iframe src="https://drive.google.com/file/d/1aXhO1nuE8u5tRAxqkPvXNkO-tH5BuCDC/preview"></iframe>
+        <h3>Reporter Cell Lines</h3>
+        <p>Assay platform</p>
+    </a>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
